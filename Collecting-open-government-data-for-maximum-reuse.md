@@ -5,10 +5,12 @@ The steps I see we need to take are:
 1. Discover what existing formats there are for describing datasets with metadata. What are NZ government agencies already using, and where are they heading? The point of this step is to make sure our work can be reused easily by agencies.
 
 >There are two standards for this: RDF, which is used in it's ["by attributes" variant](http://en.wikipedia.org/wiki/RDFa); and [microformats](http://microformats.org) which are exactly the same thing but invented by people who didn't know how to do research. Google parse both of them.
+>>Looks great, will investigate further, thanks Dave!
 
 2. Pick a standard and use it to set up a master Google spreadsheet for recording datasets. The point of this step is to have a single master list that anybody can update, which conforms to the chosen standard.
 
 >Like [this](https://data.govt.nz)?
+>>Yes, but more targeted to the still-emerging themes of GovHackNZ, and also covering the many datasets that are available in some shape or form, but which aren't yet on data.govt.nz
 
 3. Set up a Google form to collect datasets, including metadata. The point of this step is to collect as much metadata as we can at moment we learn about a dataset.
 
