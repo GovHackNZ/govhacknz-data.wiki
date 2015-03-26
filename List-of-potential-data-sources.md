@@ -13,6 +13,7 @@
 * Ministry of Transport [Statistics](http://www.transport.govt.nz/research/)
 * Wellington City Council [Open Data Portal](http://data.wcc.opendata.arcgis.com/)
 * Otago Regional Council [Open Data Portal](http://data.orc.govt.nz/)
+* Archives NZ [Open Data page](http://archives.govt.nz/open-data)
 
 # Links to specific datasets maintained by government entities
 * Charities [Register](https://www.charities.govt.nz/charities-in-new-zealand/the-charities-register/advanced-search/)
