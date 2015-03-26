@@ -1,5 +1,5 @@
 # Directories
-* The mothership: `www.data.govt.nz` 
+* The mothership: [data.govt.nz](http://data.govt.nz)
 
 # Government entity data pages
 
