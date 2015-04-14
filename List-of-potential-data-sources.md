@@ -8,6 +8,9 @@
 * National Library's [open data page](http://natlib.govt.nz/about-us/open-data/)
 * Ministry of Health [Statistics](http://www.health.govt.nz/nz-health-statistics)
 * Statistics NZ - [NZ.Stat](http://nzdotstat.stats.govt.nz/wbos/Index.aspx)
+  1. 2013 Census meshblock dataset (highest priority)
+  2. 2006 Census meshblock dataset 
+  3. 2006 Census CURF?
 * Land Information NZ [Data Service](https://data.linz.govt.nz/)
 * Landcare Research [Land Resource Information System](https://lris.scinfo.org.nz/)
 * Ministry of Transport [Statistics](http://www.transport.govt.nz/research/)
