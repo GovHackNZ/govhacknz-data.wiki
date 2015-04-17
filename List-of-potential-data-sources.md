@@ -25,4 +25,5 @@
 * (Environmental Science and Research, ESR) [Public Health Surveillance](https://surv.esr.cri.nz/surveillance/annual_surveillance.php)
 * Police [Victims of Crime Statistics](http://www.police.govt.nz/about-us/publication/new-recorded-crime-victimisation-statistics-rcvs)
 * Canterbury [Maps](http://opendata.canterburymaps.govt.nz/)
+* NZTA [Crash Analysis System (CAS) data](http://www.nzta.govt.nz/resources/crash-analysis-system-data/index.html)
  
