@@ -18,6 +18,7 @@
 * Otago Regional Council [Open Data Portal](http://data.orc.govt.nz/)
 * Archives NZ [Open Data page](http://archives.govt.nz/open-data)
 * Ministry of Justice [Datalab page on Convictions](http://datalab.justice.govt.nz/)
+* Regional councils shared environmental data platform [Land, Air, Water Aotearoa (LAWA)](http://www.lawa.org.nz/)
 
 # Links to specific datasets maintained by government entities
 * Charities [Register](https://www.charities.govt.nz/charities-in-new-zealand/the-charities-register/advanced-search/)
